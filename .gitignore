@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.tfvars
+*.tfvars.json
+
+# Local tooling and generated artifacts
+.env
+.DS_Store
+*.png
+*.jpg
+*.jpeg
+*.svg
+!diagrams/aws-healthops-architecture-highres.jpg
+
+# Local operator runbook; it contains live account-specific console links.
+docs/live-aws-console-links.md

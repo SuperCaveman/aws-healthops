@@ -1,0 +1,9 @@
+{
+  "source": "healthops.manual-test",
+  "detail-type": "Import Job Completed",
+  "detail": {
+    "jobId": "demo-manual-001",
+    "datastoreId": "9797a675d6664dcd8c69b87fb435b048",
+    "status": "COMPLETED"
+  }
+}
